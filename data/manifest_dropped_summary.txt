@@ -1,0 +1,7 @@
+scanned 383714
+kept 160979
+dropped label_conflict: 48135
+dropped tiny: 2103
+dropped no_html_markers: 5498
+dropped duplicate: 166999
+conflicting hashes: 928

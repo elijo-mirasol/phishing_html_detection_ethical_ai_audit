@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+joblib
+jupyter
+# optional extras
+# xgboost
+shap
+# optional local demo (src/app.py)
+fastapi
+uvicorn
